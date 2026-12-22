@@ -1,5 +1,7 @@
 # Maths for machine learning
 
+**Venkat Reddy**
+
 [Open the Jupyter notebook](ML_Math_Labs.ipynb) · [Read the 114-page PDF](book/Mathematics_for_Machine_Learning.pdf) · [Explore the datasets](data/README.md)
 
 I put these notes together while revisiting the maths behind machine learning. My favourite way to check if a formula makes sense is to change one number in the code and try to predict the output before I run it.
@@ -82,7 +84,3 @@ python -m unittest discover -s tests -v
 ```
 
 The first command reproduces the cutoff comparison. The second runs the labs and saves three plots in [results](results). The tests check the CSVs, calculations, plots and cutoff counts. The examples were tested with Python 3.12, NumPy, pandas and Matplotlib.
-
-## Credits
-
-The order of topics was inspired by Vishnu Vardhan's *Mathematics for Machine Learning* study sheets. The notebook and worked examples use synthetic data generated for this project. If you spot a mistake, please include the lab number and the result you expected when opening an issue.
